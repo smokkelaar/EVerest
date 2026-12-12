@@ -5,6 +5,8 @@
 
 # EVerest
 
+> **Questions about this repository?** Join [Server of Smokkelaar](https://discord.gg/XTkCwmTa97) and use `#ev-and-energy`. Dutch and English are welcome.
+
 EVerest is a [Linux Foundation Energy](https://lfenergy.org/) backed open-source modular
 framework for setting up a full stack environment for EV charging. The modular
 software architecture fosters customizablility and lets you configure your
