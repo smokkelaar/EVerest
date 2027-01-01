@@ -24,7 +24,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           persist-credentials: false
-          repository: ${{ github.repository_owner }}/everest-ci
+          repository: EVerest/everest-ci
           ref: ${{ inputs.ref_everest_ci }}
           path: everest-ci
       - name: Checkout repository

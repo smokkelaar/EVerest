@@ -38,7 +38,7 @@ jobs:
         id: set_sha_everest_ci
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          OWNER: ${{ github.repository_owner }}
+          OWNER: EVerest
           REF: ${{ inputs.ref_everest_ci }}
         run: |
           set -euo pipefail
@@ -53,7 +53,7 @@ jobs:
         id: set_tag_everest_ci
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          OWNER: ${{ github.repository_owner }}
+          OWNER: EVerest
           REF: ${{ inputs.ref_everest_ci }}
           TARGET_SHA: ${{ steps.set_sha_everest_ci.outputs.sha }}
         run: |

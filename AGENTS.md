@@ -134,6 +134,9 @@ in case and spelling. List with `ctest -N` first. Coverage needs
 
 CI runs the unit tests in parallel (`ctest -j "$(nproc)"` in
 `.ci/build-kit/scripts/run_unit_tests.sh`), so a test must not depend on running alone.
+CI resolves and checks out the public `EVerest/everest-ci` repository in forks as well as
+upstream. The `Main` workflow deploys nightly documentation only from `EVerest/EVerest`;
+forks build the documentation without deploying it.
 Prefer port 0 and per-test temporary directories. Tests that share a fixed resource (a
 port, a file path, a PKI or database directory) get a common `RESOURCE_LOCK`, as the libtls
 and io TLS tests do with `tls_pki`; a test that must not run next to any other gets

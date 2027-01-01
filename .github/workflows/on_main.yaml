@@ -87,7 +87,7 @@ jobs:
       is_fork: ${{ needs.setup-env.outputs.is_fork == 'true' }}
       build_kit_artifact_name: ${{ needs.build-build-kit.outputs.build_kit_artifact_name }}
       build_kit_image_tag: ${{ needs.build-build-kit.outputs.build_kit_image_tag }}
-      deploy_docs: true
+      deploy_docs: ${{ github.repository == 'EVerest/EVerest' }}
       instance_name: "nightly"
       display_name: "nightly (main)"
       is_release: false
